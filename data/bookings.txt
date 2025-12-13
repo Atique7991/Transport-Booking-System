@@ -1,3 +1,0 @@
-1|1|0|Dhaka->Sylhet|2025-01-01|assigned
-2|1|0|Dhaka->Chittagong|2025-02-02|pending
-3|1|0|Dhaka->Kushtia|2025-03-03|pending
