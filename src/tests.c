@@ -13,7 +13,7 @@ void test_login_passenger() {
 /* ---------------------- */
 void test_login_driver() {
     User u;
-    int ok = login_user("rafi", "driver", "999", &u);
+    int ok = login_user("tonoy", "driver", "999", &u);
     printf("Test2 Login Driver expected:1 actual:%d success:%d\n",
            ok, ok == 1 && u.id == 2);
 }
